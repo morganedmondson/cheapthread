@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheapThread</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>CheapThread</h1>
+        <p class="tagline">Find the cheapest clothing across ASOS, H&amp;M &amp; Zara</p>
+    </header>
+
+    <main>
+        <form id="search-form">
+            <div class="search-bar">
+                <input type="text" id="query" placeholder="Search for clothing (e.g. white trainers)" required>
+                <div class="price-input">
+                    <span class="currency">&pound;</span>
+                    <input type="number" id="max-price" placeholder="Max price" min="0" step="0.01">
+                </div>
+                <button type="submit" id="search-btn">Search</button>
+            </div>
+        </form>
+
+        <div id="warnings" class="warnings" hidden></div>
+
+        <div id="loading" class="loading" hidden>
+            <div class="spinner"></div>
+            <p>Searching retailers...</p>
+        </div>
+
+        <div id="results-info" class="results-info" hidden></div>
+        <div id="results" class="results-grid"></div>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
